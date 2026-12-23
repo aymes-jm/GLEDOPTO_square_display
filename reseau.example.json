@@ -1,0 +1,8 @@
+{
+  "mode": "sta",
+  "ssid": "MON_RESEAU_WIFI",
+  "password": "MON_MOT_DE_PASSE",
+  "port": 80,
+  "ap_ssid": "Matrice-Noel",
+  "ap_password": "noelnoel"
+}

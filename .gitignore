@@ -1,0 +1,20 @@
+# Environnement Python local
+.venv/
+__pycache__/
+*.pyc
+
+# Sauvegardes et firmwares locaux (non destinés au dépôt)
+backup_wled.bin
+ESP32_GENERIC-*.bin
+
+# Identifiants WiFi locaux
+reseau.json
+
+# Fichiers d'état locaux
+niveau.txt
+
+# Images de test locales non utilisées par le jeu de base
+images/sources/gui.png
+images/sources/renne.jpeg
+images/sources/renne-flairé-rouge-35469281.webp
+images/sources/il_1080xN.3501087279_f2wu.avif

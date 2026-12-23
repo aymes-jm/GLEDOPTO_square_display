@@ -1,0 +1,262 @@
+{
+  "format": "RGB888 brut, 16x16, 768 octets par image, ligne par ligne (haut-gauche -> bas-droite), fond noir",
+  "cablage_matrice": "serpentin ; le module noel_images.py applique la correspondance (index 0 = coin haut-gauche)",
+  "normalisation": {
+    "metrique": "moyenne de la valeur HSV V = max(R,G,B) sur les pixels allumes (RGB > 8)",
+    "cible": 185.0,
+    "echelle": 255,
+    "methode": "facteur multiplicatif uniforme sur les canaux RGB, ecretage a 255, fond noir preserve"
+  },
+  "images": [
+    {
+      "nom": "pere_noel",
+      "titre": "Père Noël",
+      "fichier_png": "png/pere_noel.png",
+      "fichier_rgb": "rgb/pere_noel.rgb",
+      "octets_rgb": 768,
+      "gain_normalisation": 0.896,
+      "avant_normalisation": {
+        "pixels_allumes": 164,
+        "v_moyen_allumes": 206.17,
+        "luminance_moyenne_allumes": 135.21,
+        "luminance_moyenne_totale": 86.62,
+        "v_max": 255
+      },
+      "apres_normalisation": {
+        "pixels_allumes": 164,
+        "v_moyen_allumes": 184.98,
+        "luminance_moyenne_allumes": 121.31,
+        "luminance_moyenne_totale": 77.72,
+        "v_max": 228
+      },
+      "source": {
+        "site": "Openclipart",
+        "titre": "Santa Claus",
+        "auteur": "frankes",
+        "page": "https://openclipart.org/detail/234595/santa-claus",
+        "image": "https://openclipart.org/image/400px/234595",
+        "licence": "Domaine public (Openclipart, CC0)",
+        "fichier": "sources/pere_noel_openclipart_234595.png"
+      }
+    },
+    {
+      "nom": "sapin",
+      "titre": "Sapin de Noël",
+      "fichier_png": "png/sapin.png",
+      "fichier_rgb": "rgb/sapin.rgb",
+      "octets_rgb": 768,
+      "gain_normalisation": 1.075,
+      "avant_normalisation": {
+        "pixels_allumes": 99,
+        "v_moyen_allumes": 177.25,
+        "luminance_moyenne_allumes": 132.55,
+        "luminance_moyenne_totale": 51.26,
+        "v_max": 255
+      },
+      "apres_normalisation": {
+        "pixels_allumes": 99,
+        "v_moyen_allumes": 184.98,
+        "luminance_moyenne_allumes": 141.24,
+        "luminance_moyenne_totale": 54.62,
+        "v_max": 255
+      },
+      "source": {
+        "site": "Openclipart",
+        "titre": "Christmas tree",
+        "auteur": "Anonymous",
+        "page": "https://openclipart.org/detail/12713/christmas-tree-by-anonymous-12713",
+        "image": "https://openclipart.org/image/400px/12713",
+        "licence": "Domaine public (Openclipart, CC0)",
+        "fichier": "sources/sapin_openclipart_12713.png"
+      }
+    },
+    {
+      "nom": "boule",
+      "titre": "Boule de Noël",
+      "fichier_png": "png/boule.png",
+      "fichier_rgb": "rgb/boule.rgb",
+      "octets_rgb": 768,
+      "gain_normalisation": 1.458,
+      "avant_normalisation": {
+        "pixels_allumes": 102,
+        "v_moyen_allumes": 148.67,
+        "luminance_moyenne_allumes": 80.85,
+        "luminance_moyenne_totale": 32.22,
+        "v_max": 255
+      },
+      "apres_normalisation": {
+        "pixels_allumes": 102,
+        "v_moyen_allumes": 185.18,
+        "luminance_moyenne_allumes": 110.66,
+        "luminance_moyenne_totale": 44.09,
+        "v_max": 255
+      },
+      "source": {
+        "site": "FreeSVG",
+        "titre": "Simple tree ornament (SVG ID #66161)",
+        "auteur": "FreeSVG (CC0)",
+        "page": "https://freesvg.org/simple-tree-ornament",
+        "image": "https://freesvg.org/img/SimpleTreeBauble11.png",
+        "licence": "Domaine public (CC0)",
+        "fichier": "sources/boule_freesvg_66161_SimpleTreeBauble11.png"
+      }
+    },
+    {
+      "nom": "lutin",
+      "titre": "Lutin de Noël",
+      "fichier_png": "png/lutin.png",
+      "fichier_rgb": "rgb/lutin.rgb",
+      "octets_rgb": 768,
+      "gain_normalisation": 0.916,
+      "avant_normalisation": {
+        "pixels_allumes": 162,
+        "v_moyen_allumes": 201.79,
+        "luminance_moyenne_allumes": 108.8,
+        "luminance_moyenne_totale": 68.85,
+        "v_max": 255
+      },
+      "apres_normalisation": {
+        "pixels_allumes": 162,
+        "v_moyen_allumes": 185.07,
+        "luminance_moyenne_allumes": 99.41,
+        "luminance_moyenne_totale": 62.91,
+        "v_max": 234
+      },
+      "source": {
+        "site": "Openclipart",
+        "titre": "Christmas Elf",
+        "auteur": "j4p4n",
+        "page": "https://openclipart.org/detail/312501/christmas-elf",
+        "image": "https://openclipart.org/image/400px/312501",
+        "licence": "Domaine public (Openclipart, CC0)",
+        "fichier": "sources/lutin_openclipart_312501.png"
+      }
+    },
+    {
+      "nom": "etoile",
+      "titre": "Étoile de Noël",
+      "fichier_png": "png/etoile.png",
+      "fichier_rgb": "rgb/etoile.rgb",
+      "octets_rgb": 768,
+      "gain_normalisation": 0.831,
+      "avant_normalisation": {
+        "pixels_allumes": 98,
+        "v_moyen_allumes": 222.24,
+        "luminance_moyenne_allumes": 175.27,
+        "luminance_moyenne_totale": 67.09,
+        "v_max": 255
+      },
+      "apres_normalisation": {
+        "pixels_allumes": 98,
+        "v_moyen_allumes": 184.69,
+        "luminance_moyenne_allumes": 145.78,
+        "luminance_moyenne_totale": 55.81,
+        "v_max": 212
+      },
+      "source": {
+        "site": "Openclipart",
+        "titre": "star",
+        "auteur": "crisg",
+        "page": "https://openclipart.org/detail/188950/star",
+        "image": "https://openclipart.org/image/400px/188950",
+        "licence": "Domaine public (Openclipart, CC0)",
+        "fichier": "sources/etoile_openclipart_188950.png"
+      }
+    },
+    {
+      "nom": "cadeau",
+      "titre": "Cadeau",
+      "fichier_png": "png/cadeau.png",
+      "fichier_rgb": "rgb/cadeau.rgb",
+      "octets_rgb": 768,
+      "gain_normalisation": 1.142,
+      "avant_normalisation": {
+        "pixels_allumes": 144,
+        "v_moyen_allumes": 171.39,
+        "luminance_moyenne_allumes": 133.9,
+        "luminance_moyenne_totale": 75.32,
+        "v_max": 255
+      },
+      "apres_normalisation": {
+        "pixels_allumes": 144,
+        "v_moyen_allumes": 185.19,
+        "luminance_moyenne_allumes": 150.7,
+        "luminance_moyenne_totale": 84.77,
+        "v_max": 255
+      },
+      "source": {
+        "site": "FreeSVG",
+        "titre": "Christmas icon set (icône cadeau)",
+        "auteur": "FreeSVG (CC0)",
+        "page": "https://freesvg.org/christmas-icon-set",
+        "image": "https://freesvg.org/img/christmas_icon_set.png",
+        "licence": "Domaine public (CC0)",
+        "fichier": "sources/cadeau_freesvg_christmas_icon_set.png",
+        "note": "Recadrage de l'icône cadeau (68,84)-(265,274) dans la planche source"
+      }
+    },
+    {
+      "nom": "renne",
+      "titre": "Renne de Noël",
+      "fichier_png": "png/renne.png",
+      "fichier_rgb": "rgb/renne.rgb",
+      "octets_rgb": 768,
+      "gain_normalisation": 1.229,
+      "avant_normalisation": {
+        "pixels_allumes": 162,
+        "v_moyen_allumes": 151.64,
+        "luminance_moyenne_allumes": 112.47,
+        "luminance_moyenne_totale": 71.18,
+        "v_max": 255
+      },
+      "apres_normalisation": {
+        "pixels_allumes": 162,
+        "v_moyen_allumes": 184.99,
+        "luminance_moyenne_allumes": 137.69,
+        "luminance_moyenne_totale": 87.13,
+        "v_max": 255
+      },
+      "source": {
+        "site": "Openclipart",
+        "titre": "Reindeer (#1)",
+        "auteur": "oksmith",
+        "page": "https://openclipart.org/detail/312393/reindeer",
+        "image": "https://openclipart.org/image/400px/312393",
+        "licence": "Domaine public (Openclipart, CC0 ; d'après publicdomainq.net)",
+        "fichier": "sources/renne_openclipart_312393.png"
+      }
+    },
+    {
+      "nom": "flocon",
+      "titre": "Flocon de neige",
+      "fichier_png": "png/flocon.png",
+      "fichier_rgb": "rgb/flocon.rgb",
+      "octets_rgb": 768,
+      "gain_normalisation": 0.88,
+      "avant_normalisation": {
+        "pixels_allumes": 65,
+        "v_moyen_allumes": 210.08,
+        "luminance_moyenne_allumes": 152.96,
+        "luminance_moyenne_totale": 38.84,
+        "v_max": 255
+      },
+      "apres_normalisation": {
+        "pixels_allumes": 65,
+        "v_moyen_allumes": 184.92,
+        "luminance_moyenne_allumes": 134.7,
+        "luminance_moyenne_totale": 34.2,
+        "v_max": 224
+      },
+      "source": {
+        "site": "SimplePixelArt / Nikoichu",
+        "titre": "Snowflake - 1-bit icon (16x16)",
+        "auteur": "nikoichu",
+        "page": "https://simplepixelart.com/art/snowflake-1-bit-icon",
+        "image": "https://touch.ninosaur.com/coloring/files/art-original/snowflake-1-bit-icon.png",
+        "licence": "Domaine public (CC0)",
+        "fichier": "sources/flocon_nikoichu_1bit_16x16.png",
+        "note": "Motif blanc 16x16 extrait du fichier source et recolore en palette bleu glace / cyan / blanc"
+      }
+    }
+  ]
+}
